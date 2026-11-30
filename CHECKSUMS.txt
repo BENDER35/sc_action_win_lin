@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+93e2a0878337bad16bb156fc0c0fe6dc5697bb69ac3a81e38d91604cc6ef7c8f  sc_action_win_lin_v1.0.0.zip
+f6f692a212dea570780189350df68aa50249ebca181d4fc4423f1e6977a19a2d  install_action.ps1
